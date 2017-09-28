@@ -4,6 +4,8 @@ For now this is just a place to jot down notes about improvements that could be 
 
 ## Gaps with safeguard-bash
 
+- Favorites
+- Me endpoint
 - SystemVerification/Manufacturing
 - Swagger parsing--show methods, data types
 
