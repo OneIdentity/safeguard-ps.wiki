@@ -1,5 +1,3 @@
-# safeguard-ps
-
 For now this is just a place to jot down notes about improvements that could be made to safeguard-ps.  In the future, we may put up samples and HowTo information here.
 
 ## Gaps with safeguard-bash
