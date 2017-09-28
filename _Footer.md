@@ -1,0 +1,1 @@
+(c) 2017 One Identity LLC. All rights reserved.
