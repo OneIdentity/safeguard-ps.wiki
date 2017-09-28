@@ -6,6 +6,7 @@ For now this is just a place to jot down notes about improvements that could be 
 
 - Favorites
 - Me endpoint
+- Linked accounts
 - SystemVerification/Manufacturing
 - Swagger parsing--show methods, data types
 
