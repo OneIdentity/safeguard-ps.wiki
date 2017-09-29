@@ -5,9 +5,9 @@ For now this is just a place to jot down notes about improvements that could be 
 ## Gaps with safeguard-bash
 
 - Favorites
-- Me endpoint
+- ~~Me endpoint~~
 - Linked accounts
-- SystemVerification/Manufacturing
+- ~~SystemVerification/Manufacturing~~
 - Swagger parsing--show methods, data types
 
 ## Feature Requests
